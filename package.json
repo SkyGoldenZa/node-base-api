@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/SkyGoldenZa/node-base-api#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.0"
   },
   "devDependencies": {
     "babel-cli": "^6.26.0",
